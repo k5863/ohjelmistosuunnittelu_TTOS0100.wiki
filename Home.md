@@ -13,7 +13,10 @@ Tämä on harjoitustyön etusivu. Muokkaa tätä
 * Versionumero 0.1
 * [Linkki otsikko](vaatimusmaarittely)
 
-*[Esimerkkitapaus](esimerkki testitapaus.md)
+
+### Vaatimusmäärittelyn runkoa linkkeinä eri sivuihin
+
+*[esimerkki testitapaus.md](esimerkki testitapaus.md)
 
 
 
